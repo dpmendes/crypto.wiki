@@ -5,6 +5,7 @@ Welcome to the crypto wiki!
 
 # Deployment Procedure
 1. Install MongoDB available at https://www.mongodb.com/download-center
+2. Run MongoDB according to the instructions for your OS available at https://docs.mongodb.com/manual/installation/
 
 
 # Challenges
