@@ -17,4 +17,4 @@ Welcome to the crypto wiki!
 # Known Issues
 
 1. MongoDBClient closes the database connection on its finalize() method.
-2. MongoDB use can be optimizing by using Spring Data for MongoDB. Check http://spring.io/guides/gs/accessing-data-mongodb/
+2. MongoDB use can be optimized by using Spring Data for MongoDB. Check http://spring.io/guides/gs/accessing-data-mongodb/
