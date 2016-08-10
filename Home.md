@@ -12,3 +12,8 @@ Welcome to the crypto wiki!
 
 1. Unable to create a key manually in order to compare the DES Java encrypter to online tools.
 2. Plain DES encryption has been used in order to be able to generate always the same key. Thus, Unit Tests can be run successfully on the DES encrypter class.
+
+
+# Known Issues
+
+1. MongoDBClient closes the database connection on its finalize() method.
