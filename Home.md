@@ -12,6 +12,7 @@ Welcome to the crypto wiki!
 
 1. Unable to create a key manually in order to compare the DES Java encrypter to online tools.
 2. Plain DES encryption has been used in order to be able to generate always the same key. Thus, Unit Tests can be run successfully on the DES encrypter class.
+3. Adding the JavaServer Faces facet to the project. Many plugins had to be installed.
 
 
 # Known Issues
