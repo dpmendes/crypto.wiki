@@ -22,5 +22,4 @@ Welcome to the crypto wiki!
 1. MongoDBClient closes the database connection on its finalize() method.
 2. MongoDB use can be optimized by using Spring Data for MongoDB. Reference:
 http://spring.io/guides/gs/accessing-data-mongodb/
-3. Each query submitted from the web page opens three new connections to the database. This can be corrected by creating means of controlling the database current collection being accessed.
-4. The application web pages can be made dynamic by using Facelets.
+3. The application web pages can be made dynamic by using Facelets.
