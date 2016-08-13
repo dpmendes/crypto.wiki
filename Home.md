@@ -9,16 +9,25 @@ Welcome to the crypto wiki!
 ![JavaServer Faces Pages](https://s10.postimg.org/4ucqj2pah/pages.jpg)
 
 # Deployment Procedure
-1. Install MongoDB available at https://www.mongodb.com/download-center
+* Install MongoDB available at https://www.mongodb.com/download-center
 
-2. Run MongoDB according to the instructions for your OS available at https://docs.mongodb.com/manual/installation/
+* Run MongoDB according to the instructions for your OS available at https://docs.mongodb.com/manual/installation/
 
-3. Using MongoDB shell, insert a user in order to access the deployed web application with the following command:
+* Using MongoDB shell, insert a user in order to access the deployed web application with the following command:
 
-3.1. db.login.insert({"username":"yyy", "password":"12345678"})
+* db.login.insert({"username":"yyy", "password":"12345678"})
+
 where 'yyy' is any username you choose and '12345678' can be any password, as long as it is EXACTLY 8 characters long.
 
-4. Install Tomcat v7.0 server
+* Install Tomcat v7.0 server
+
+* Deploy 'Crypto/WEB_APP/Crypto.war'
+
+* Access the deployed application 'home.xhtml'
+
+* Login with the user inserted in MongoDB (user 'yyy', password '12345678' in the previous example)
+
+* After a successful login, try the Encrypt, Decrypt and Log pages
 
 
 # Challenges
@@ -31,7 +40,8 @@ where 'yyy' is any username you choose and '12345678' can be any password, as lo
 
 # Known Issues
 
-1. MongoDBClient closes the database connection on its finalize() method.
-2. MongoDB use can be optimized by using Spring Data for MongoDB. Reference:
+1. DES encryption can be switched to more powerful algorithms.
+2. MongoDBClient closes the database connection on its finalize() method.
+3. MongoDB use can be optimized by using Spring Data for MongoDB. Reference:
 http://spring.io/guides/gs/accessing-data-mongodb/
-3. The application web pages can be made dynamic by using Facelets.
+4. The application web pages can be made dynamic by using Facelets.
