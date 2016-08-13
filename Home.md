@@ -10,10 +10,14 @@ Welcome to the crypto wiki!
 
 # Deployment Procedure
 1. Install MongoDB available at https://www.mongodb.com/download-center
+
 2. Run MongoDB according to the instructions for your OS available at https://docs.mongodb.com/manual/installation/
+
 3. Using MongoDB shell, insert a user in order to access the deployed web application with the following command:
+
 3.1. db.login.insert({"username":"yyy", "password":"12345678"})
 where 'yyy' is any username you choose and '12345678' can be any password, as long as it is EXACTLY 8 characters long.
+
 4. Install Tomcat v7.0 server
 
 
