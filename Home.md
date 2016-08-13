@@ -2,7 +2,11 @@ Welcome to the crypto wiki!
 
 # System Architecture
 
+## Classes Diagram
 ![Crypto Classes](https://s10.postimg.org/p9ynvzb1l/crypto_classes.jpg)
+
+## Web Pages
+![JavaServer Faces Pages](https://s10.postimg.org/4ucqj2pah/pages.jpg)
 
 # Deployment Procedure
 1. Install MongoDB available at https://www.mongodb.com/download-center
